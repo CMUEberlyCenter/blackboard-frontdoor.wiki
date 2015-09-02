@@ -1,3 +1,3 @@
 Welcome to the blackboard-frontdoor wiki!
 
-Lorelei's notes from Meg's demo on 9/2/15
+[Lorelei's notes](https://github.com/CMUEberlyCenter/blackboard-frontdoor/wiki/Lorelei's-%28unorganized%29-notes)
